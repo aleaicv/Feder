@@ -1,0 +1,65 @@
+{
+  "name": "feder-notes",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "author": "CodexFabrica",
+  "homepage": "https://github.com/CodexFabrica/Feder",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview --port 4174",
+    "test": "node --test tests/*.test.mjs",
+    "electron:start": "electron .",
+    "electron:dev": "concurrently -k \"vite --port 5174\" \"wait-on tcp:5174 && npm run electron:start\"",
+    "electron:build": "vite build --base=./ && electron-builder"
+  },
+  "dependencies": {
+    "idb-keyval": "^6.2.2",
+    "katex": "^0.16.27",
+    "lucide-react": "^0.562.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "concurrently": "^9.2.1",
+    "electron": "^28.3.3",
+    "electron-builder": "^26.4.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "vite": "^7.2.4",
+    "wait-on": "^9.0.3"
+  },
+  "build": {
+    "appId": "com.codexfabrica.federnotes",
+    "productName": "Feder Notes",
+    "directories": {
+      "output": "dist_electron"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "public/feder-notes.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "artifactName": "${productName}_desktop_${version}.${ext}"
+    }
+  }
+}

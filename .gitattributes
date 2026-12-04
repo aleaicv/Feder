@@ -1,2 +1,52 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# ==============================================================================
+# Feder Suite (.gitattributes) — Cross-Platform Line Endings & Binary Handling
+# ==============================================================================
+
+# Auto-detect text files and normalize to LF in the repository
+* text=auto eol=lf
+
+# Source code, styles, markup, config & documentation -> LF
+*.js text eol=lf
+*.jsx text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.svg text eol=lf
+*.sh text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Windows scripts -> CRLF so cmd.exe / PowerShell execute cleanly on Windows
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Generated lockfiles (collapse in GitHub PR diffs & exclude from language stats)
+package-lock.json linguist-generated=true
+
+# Binary assets (never perform text/EOL conversion or text diff)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.icns binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary
+*.pdf binary
+*.zip binary
+*.tar.gz binary
+*.exe binary
+*.dll binary
+*.dmg binary

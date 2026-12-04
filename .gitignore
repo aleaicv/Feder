@@ -1,43 +1,88 @@
-# Dependencies
+# ==============================================================================
+# Feder Suite (.gitignore) — Upload only the minimum source needed to run/build
+# Keeps: src/, public/, electron/ (main.cjs & preload.js), tests/, *.bat, configs
+# ==============================================================================
+
+# --- Heavy Dependencies & Build Outputs (regenerated via npm install / BuildDesktop.bat) ---
 node_modules/
-
-# Build artifacts
 dist/
+dist-ssr/
 dist_electron/
+build/
+out/
+release/
 
-# Installer outputs
-download_installer/
+# --- Package Manager, Bundler & Test Caches ---
+.npm/
+.yarn/
+.pnpm-store/
+.vite/
+.eslintcache
+coverage/
+.nyc_output/
+logs/
+tmp/
+temp/
 
-# Environment and local config
+# --- Local Test / Sandbox Folders ---
+dummy_project/
+
+# --- Secrets, Credentials & Environment ---
 .env
 .env.*
 !.env.example
+secrets/
+.secrets/
+credentials/
+*.secret
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.local
 
-# Logs and diagnostics
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+# --- Personal User Files, Installers & Local Databases ---
+*.pdf
+*.fnotes.json
+*.feder.json
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.blockmap
+*.db
+*.sqlite
+*.sqlite3
+userData/
 
-# Coverage
-coverage/
-
-# Python cache
+# --- Python / Notebook Caches ---
 __pycache__/
-*.py[cod]
 .ipynb_checkpoints/
+.venv/
+venv/
+*.ipynb
+*.py[cod]
 
-# Editor/OS files
+# --- AI Agent, IDE & OS Folders/Files ---
+.agent/
+.agents/
+.antigravity/
+.antigravitycli/
+.claude/
+.codex/
+.cursor/
+.gemini/
+.windsurf/
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
-.idea/
+Desktop.ini
+*.log
+
+
+# Folder-Specific
+
+Feder_DOCS/node_modules/
 .vscode/
-
-# others
-.agent/
-.antigravitycli/
-
-# installers
-download_installer/
-dist_electron/win-unpacked/Feder.exe

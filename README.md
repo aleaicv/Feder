@@ -1,67 +1,84 @@
 # Feder
 
-> OPEN-SOURCE WRITTING WORKSPACE. Works in local browser, it is not a website yet. This is a side project using Antigravity.
->
-> In the near future, I'll try to rewrite Feder without Node.js. There is unnecesary MB for this lightweight Webapp.
+**A lightweight, local-first, open-source desktop suite for writing documents and annotating PDFs.**
+
+*Created by **CodexFabrica**.*
+
+---
+
+## Applications in This Suite
+
+| Application | Directory | Purpose |
+| :--- | :--- | :--- |
+| **[Feder Docs](./Feder_DOCS/README.md)** | [`Feder_DOCS/`](./Feder_DOCS) | Markdown-based writing workspace for papers, articles, notes, LaTeX math, BibTeX citations, and structured review. |
+| **[Feder Notes](./Feder_NOTES/README.md)** | [`Feder_NOTES/`](./Feder_NOTES) | Lightweight desktop PDF reader, annotator, and editor with 4-sided expandable margins, LaTeX boxes, and full Adobe Acrobat reply compatibility. |
+
+Both apps share a unified visual design (Light, Semi-Light, Semi-Dark, and Dark themes), run 100% locally in your browser or as native Electron desktop apps, and work together seamlessly—**Feder Notes** can export all your PDF highlights, side notes, and equations directly to Markdown for **Feder Docs**.
+
+---
+
+## Repository Structure
+
+```text
+Feder/
+├── Feder_DOCS/         # Markdown writing workspace (React + Vite + Electron)
+├── Feder_NOTES/        # PDF annotation & editing workspace (React + Vite + Electron)
+├── .gitignore
+├── .gitattributes
+├── FUNDING.yml
+└── README.md
+```
+
+---
 
 ## Prerequisites
 
-Before installing the application, ensure you have the following software installed on your system:
+- **Node.js**: Version `18.0` or higher (LTS recommended)
+- **npm**: Included with Node.js
 
-- **Node.js**: Version 18.0 or higher is recommended.
-- **npm**: Typically included with the Node.js installation.
+---
 
-## Installation
+## Quick Start
 
-1.  **Clone the repository**
+### 1. Clone the repository
 
-    ```bash
-    git clone https://github.com/CodexFabrica/Feder.git
-    ```
-
-2.  **Navigate to the project directory**
-
-    ```bash
-    cd Feder
-    ```
-
-3.  **Install dependencies**
-
-    ```bash
-    npm install
-    ```
-
-## Usage
-
-### Web Version
-To open the web application, you can simply run the provided batch file:
-- Double-click **`FederWebApp.bat`**
-
-Or manually via terminal:
 ```bash
-npm run dev
+git clone https://github.com/aleaicv/Feder.git
+cd Feder
 ```
 
-### Desktop Version (Development)
-To create a production build of the desktop application (executable):
+### 2. Run Feder Docs
 
-1. Double-click **`BuildDesktop.bat`**
-   - *Note: This script may request Administrator privileges to perform the build.*
-
-2. Once the build is complete, the executable files will be located in the `dist_electron` directory.
-   - The installer/setup file: `dist_electron/Feder Setup <version>.exe`
-   - Unpacked executable: `dist_electron/win-unpacked/Feder.exe`
-
-Alternatively, you can build via the command line:
 ```bash
-npm run electron:build
+cd Feder_DOCS
+npm install
+npm run dev           # Web dev mode (http://localhost:5173)
+npm run electron:dev  # Desktop app (Electron)
 ```
 
-#### Run Desktop Version:  <—
-To run the desktop version in development mode (or open the built version if it exists):
-- Double-click **`FederDesktop.bat`**
+*Windows shortcuts inside `Feder_DOCS/`: `FederWebApp.bat`, `FederDesktop.bat`, `BuildDesktop.bat`.*
 
-Or manually:
+### 3. Run Feder Notes
+
 ```bash
-npm run electron:dev
+cd Feder_NOTES
+npm install
+npm run dev           # Web dev mode (http://localhost:5174)
+npm run electron:dev  # Desktop app (Electron)
 ```
+
+*Windows shortcuts inside `Feder_NOTES/`: `FederNotesWebApp.bat`, `FederNotesDesktop.bat`, `BuildDesktop.bat`.*
+
+---
+
+## Privacy & Local-First Design
+
+- **Zero telemetry:** All documents, PDFs, sidecar workspaces, and settings stay strictly on your local machine.
+- **No hardcoded secrets:** Optional AI writing integrations in Feder Docs use your own API keys (or a local Ollama server) stored locally on your device and never committed to source control.
+
+---
+
+## Documentation
+
+- [Feder Docs README](./Feder_DOCS/README.md)
+- [Feder Notes README](./Feder_NOTES/README.md)
