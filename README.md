@@ -2,7 +2,7 @@
 
 **A lightweight, local-first, open-source desktop suite for writing documents and annotating PDFs.**
 
-*Created by **CodexFabrica**.*
+CodexFabrica
 
 ---
 
