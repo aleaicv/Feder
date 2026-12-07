@@ -6,7 +6,9 @@ function createWindow() {
     const win = new BrowserWindow({
         width: 1200,
         height: 800,
-        icon: path.join(__dirname, '../public/feder.ico'),
+        icon: app.isPackaged
+            ? path.join(__dirname, '../dist/feder.ico')
+            : path.join(__dirname, '../public/feder.ico'),
         titleBarStyle: 'hidden',
         titleBarOverlay: {
             color: 'rgba(0, 0, 0, 0)',

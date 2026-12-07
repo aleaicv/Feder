@@ -1,7 +1,7 @@
 {
   "name": "feder",
   "private": true,
-  "version": "2.5.0",
+  "version": "2.7.0",
   "type": "module",
   "main": "electron/main.cjs",
   "author": "CodexFabrica",
@@ -63,6 +63,8 @@
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
+      "installerIcon": "public/feder.ico",
+      "uninstallerIcon": "public/feder.ico",
       "artifactName": "${productName}_desktop_${version}.${ext}"
     }
   }

@@ -13,7 +13,9 @@ function createWindow() {
         height: 880,
         minWidth: 960,
         minHeight: 620,
-        icon: path.join(__dirname, '../public/feder-notes.ico'),
+        icon: app.isPackaged
+            ? path.join(__dirname, '../dist/feder-notes.ico')
+            : path.join(__dirname, '../public/feder-notes.ico'),
         titleBarStyle: 'hidden',
         titleBarOverlay: {
             color: 'rgba(0, 0, 0, 0)',

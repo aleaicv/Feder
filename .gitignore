@@ -8,9 +8,18 @@ node_modules/
 dist/
 dist-ssr/
 dist_electron/
+download_installer/
+desktop_installers/
+win-unpacked/
+mac/
+linux-unpacked/
 build/
 out/
 release/
+latest.yml
+latest-*.yml
+builder-debug.yml
+builder-effective-config.yaml
 
 # --- Package Manager, Bundler & Test Caches ---
 .npm/
@@ -51,6 +60,8 @@ credentials/
 *.dmg
 *.AppImage
 *.blockmap
+*.nsis.*
+*.nupkg
 *.db
 *.sqlite
 *.sqlite3

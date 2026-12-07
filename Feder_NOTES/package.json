@@ -1,7 +1,7 @@
 {
   "name": "feder-notes",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.7.0",
   "type": "module",
   "main": "electron/main.cjs",
   "author": "CodexFabrica",
@@ -59,6 +59,8 @@
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
+      "installerIcon": "public/feder-notes.ico",
+      "uninstallerIcon": "public/feder-notes.ico",
       "artifactName": "${productName}_desktop_${version}.${ext}"
     }
   }

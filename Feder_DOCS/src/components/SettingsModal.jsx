@@ -271,7 +271,7 @@ export function SettingsModal({ onClose, metadata, onUpdate, mode, settings, onU
                             ))}
                         </div>
                         <div className="sidebar-footer-version">
-                            Feder Desktop v2.5.0
+                            Feder Docs v2.7.0
                         </div>
                     </div>
 
